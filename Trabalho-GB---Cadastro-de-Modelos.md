@@ -1,6 +1,9 @@
 AngularJS
 Video Aula: Youtube(Loiane Groner)
 
+Node.JS
+Video Aula: Youtube(Rodrigo Granas)
+
 * Ferramentas utilizadas:
 * 1º) NodeJS 
 * 2º) TypeScript ( prompt:   npm install -g typescript )
